@@ -1,0 +1,10 @@
+/build/
+/.mygo/
+mygo_windows_*.syso
+
+# local builds and binaries
+/earshot
+*.exe
+*.test
+*.out
+.DS_Store
